@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relógio Digital - Fusos Horários</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⏰ Relógio Digital Global</h1>
+            <p>Horários em Diferentes Fusos Horários</p>
+        </header>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Buscar cidade ou fuso horário..." class="search-input">
+            <select id="timezoneSelect" class="timezone-select">
+                <option value="">Selecione um fuso horário</option>
+            </select>
+            <button id="addBtn" class="btn-add">+ Adicionar</button>
+            <button id="resetBtn" class="btn-reset">🔄 Resetar</button>
+        </div>
+
+        <div class="clocks-grid" id="clocksGrid">
+            <!-- Relógios serão inseridos aqui -->
+        </div>
+
+        <footer>
+            <p>Desenvolvido com ❤️ | Atualização em tempo real</p>
+        </footer>
+    </div>
+
+    <script src="timezones.js"></script>
+    <script src="clock.js"></script>
+</body>
+</html>
